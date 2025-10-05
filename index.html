@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>String Handling Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>String Handling Operations</h1>
+    <form id="stringForm">
+      <label for="name">Enter Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="address">Enter Address:</label>
+      <input type="text" id="address" required>
+
+      <button type="button" onclick="handleStrings()">Submit</button>
+    </form>
+
+    <div class="results">
+      <h2>Results</h2>
+      <p id="length"></p>
+      <p id="uppercase"></p>
+      <p id="lowercase"></p>
+      <p id="concat"></p>
+      <p id="trimmed"></p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
